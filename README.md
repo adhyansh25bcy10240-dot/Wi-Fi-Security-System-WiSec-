@@ -9,7 +9,7 @@ No admin page acess required at all!
 
 Problem : Not many wifi tools available and the ones which are there require more access. Also this project can be used to explore wifi networking and learning
 
-Project Goal:
+# Project Goal:
 
 A product cans wifi, shows connected device tracks history in forms of logs spots suspicious activity using an AI getting trained more and more using 2-D dataset classfifcation using packet scanning, port scanning and arp scanning
 
